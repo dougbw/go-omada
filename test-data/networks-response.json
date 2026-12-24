@@ -1,0 +1,74 @@
+{
+    "errorCode": 0,
+    "msg": "Success.",
+    "result": {
+        "totalRows": 3,
+        "currentPage": 1,
+        "currentSize": 3,
+        "data": [
+            {
+                "id": "65bee8cd86967408e454daaa",
+                "site": "Default",
+                "name": "Default",
+                "purpose": "interface",
+                "vlan": 1,
+                "gatewaySubnet": "10.0.0.1/24",
+                "dhcpSettings": {
+                    "enable": true,
+                    "ipaddrStart": "10.0.0.100",
+                    "ipaddrEnd": "10.0.0.199",
+                    "dhcpns": "auto",
+                    "leasetime": 120,
+                    "options": []
+                },
+                "domain": "omada.home",
+                "interface": true,
+                "primary": true
+            },
+            {
+                "id": "65bee8cd86967408e454daab",
+                "site": "Default",
+                "name": "Lab",
+                "purpose": "interface",
+                "vlan": 20,
+                "gatewaySubnet": "10.0.20.1/24",
+                "dhcpSettings": {
+                    "enable": true,
+                    "ipaddrStart": "10.0.20.100",
+                    "ipaddrEnd": "10.0.20.199",
+                    "dhcpns": "manual",
+                    "priDns": "10.0.0.53",
+                    "leasetime": 120,
+                    "options": [
+                        {
+                            "custom": false,
+                            "name": "Domain Name",
+                            "code": 15,
+                            "type": 0,
+                            "value": "lab.home"
+                        },
+                        {
+                            "custom": false,
+                            "name": "NTP Server",
+                            "code": 42,
+                            "type": 1,
+                            "value": "10.0.0.123"
+                        }
+                    ]
+                },
+                "interface": true,
+                "primary": false
+            },
+            {
+                "id": "65bee8cd86967408e454daac",
+                "site": "Default",
+                "name": "Guest",
+                "purpose": "interface",
+                "vlan": 30,
+                "gatewaySubnet": "10.0.30.1/24",
+                "interface": true,
+                "primary": false
+            }
+        ]
+    }
+}
